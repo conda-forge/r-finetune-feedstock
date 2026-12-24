@@ -3,7 +3,7 @@
 
 package:
   name: r-finetune
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0568b08d6d197bd0af02bcd06c176a5ae827be1a6bc044ab489e10716d7b683d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
